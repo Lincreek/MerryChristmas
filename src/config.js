@@ -5,8 +5,8 @@ export const ASSET_CONFIG = {
   externalGiftsGLB: null,
   externalHDRI: null,
 
-  balloonFontTTF: './assets/fonts/LilitaOne-Regular.ttf',
-  scriptFontTTF: './assets/fonts/GreatVibes-Regular.ttf',
+  balloonFontTTF: './assets/fonts/BalloonRounded-Black.ttf',
+  scriptFontTTF: './assets/fonts/BrushScriptMT.ttf',
   fallbackTypefaceJSON: './assets/fonts/helvetiker_bold.typeface.json',
 };
 
