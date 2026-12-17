@@ -1,0 +1,26 @@
+# Local workspaces
+.DS_Store
+Thumbs.db
+.env*
+*.log
+*.key
+*.pem
+.idea/
+.vscode/
+node_modules/
+.venv/
+_tmp/
+.tmp/
+.workbuddy/
+.wbapp*
+# Keep local recordings and demo captures out of Git
+assets/audio/
+*.[mM][pP]3
+*.wav
+*.aac
+*.flac
+*.m4a
+*.ogg
+*.mov
+*.mp4
+*.webm
