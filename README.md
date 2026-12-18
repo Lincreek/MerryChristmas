@@ -4,7 +4,7 @@ English · [简体中文](README.zh-CN.md)
 
 A 36-second interactive Christmas card rendered in real time with Three.js. Follow an ice-blue comet up the tree, watch a shower of sparks light the square, then launch your own fireworks under the aurora.
 
-![Red foil letters forming above the gifts beneath the aurora](docs/finale.jpg)
+![Merry Christmas in red foil letters and Happy New Year in gold script, framed by fireworks and the northern lights](docs/finale.jpg)
 
 ## Play locally
 
